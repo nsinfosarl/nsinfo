@@ -1,5 +1,8 @@
 # CHANGELOG NSINFO FOR [DOLIBARR ERP CRM](https://www.dolibarr.org)
 
+## 24.0.8 - 28/11/2026
+- Fichiers de langue : commentaires traduits en français
+
 ## 24.0.7 - 25/11/2026
 - Code : commentaires traduits en français
 

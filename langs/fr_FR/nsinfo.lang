@@ -17,9 +17,9 @@
 # Générique
 #
 
-# Module label 'ModuleNsinfoName'
+# Libellé du module 'ModuleNsinfoName'
 ModuleNsinfoName = NSINFO - Framework
-# Module description 'ModuleNsinfoDesc'
+# Description du module 'ModuleNsinfoDesc'
 ModuleNsinfoDesc = Framework de fonctions liées aux modules et développement NSINFO
 NsinfoArea = Espace NS INFO
 

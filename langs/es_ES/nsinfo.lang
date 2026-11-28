@@ -14,12 +14,12 @@
 # along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
 #
-# General
+# Général
 #
 
-# Module label 'ModuleNsinfoName'
+# Libellé du module 'ModuleNsinfoName'
 ModuleNsinfoName = NSINFO - Framework
-# Module description 'ModuleNsinfoDesc'
+# Description du module 'ModuleNsinfoDesc'
 ModuleNsinfoDesc = Framework de funciones para los módulos y el desarrollo NSINFO
 NsinfoArea = Área NS INFO
 

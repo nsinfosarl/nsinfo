@@ -17,9 +17,9 @@
 # Allgemein
 #
 
-# Module label 'ModuleNsinfoName'
+# Libellé du module 'ModuleNsinfoName'
 ModuleNsinfoName = NSINFO - Framework
-# Module description 'ModuleNsinfoDesc'
+# Description du module 'ModuleNsinfoDesc'
 ModuleNsinfoDesc = Funktions-Framework für die NSINFO-Module und -Entwicklung
 NsinfoArea = NS INFO Bereich
 
