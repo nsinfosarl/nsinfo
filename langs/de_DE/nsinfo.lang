@@ -155,6 +155,7 @@ NsinfoCfgInvalid = Ungültige Datei: Es handelt sich nicht um eine Einstellungss
 NsinfoCfgOtherModule = Diese Datei ist die Sicherung des Moduls „%s“ und nicht von „%s“.
 NsinfoCfgImported = %s Einstellung(en) importiert.
 NsinfoCfgSkipped = %s Einstellung(en) ignoriert (außerhalb des Moduls).
+NsinfoCfgReset = %s Einstellung(en) auf null zurückgesetzt (nicht in der Datei).
 NsinfoCfgImportHelp = Nur Einstellungen, deren Name mit %s beginnt, werden importiert; bereits vorhandene werden ersetzt.
 NsinfoCfgCount = %s Einstellung(en) in diesem Modul gespeichert, davon %s sensibel (Passwort, Schlüssel, Token).
 NsinfoCfgShowDetail = Details der Einstellungen anzeigen (zur Auswahl der zu exportierenden)

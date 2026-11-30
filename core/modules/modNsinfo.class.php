@@ -87,8 +87,8 @@ class modNsinfo extends DolibarrModules
 		$this->langfiles = array("nsinfo@nsinfo");
 		$this->phpmin = array(5, 5); // Version minimale de PHP requise par le module
 		$this->need_dolibarr_version = array(11, -3); // Version minimale de Dolibarr requise par le module
-		$this->warnings_activation = array(); // Avertissement à afficher lors de l'activation du module. array('always'='text') or array('FR'='textfr','ES'='textes'...)
-		$this->warnings_activation_ext = array(); // Avertissement à afficher lors de l'activation d'un module externe. array('always'='text') or array('FR'='textfr','ES'='textes'...)
+		$this->warnings_activation = array(); // Avertissement à afficher lors de l'activation du module. array('always'='text') ou array('FR'='textfr','ES'='textes'...)
+		$this->warnings_activation_ext = array(); // Avertissement à afficher lors de l'activation d'un module externe. array('always'='text') ou array('FR'='textfr','ES'='textes'...)
 		//$this->automatic_activation = array('FR'=>'NsinfoWasAutomaticallyActivatedBecauseOfYourCountryChoice');
 
 

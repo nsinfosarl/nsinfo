@@ -155,6 +155,7 @@ NsinfoCfgInvalid = File non valido: non è un salvataggio dei parametri di un mo
 NsinfoCfgOtherModule = Questo file è il salvataggio del modulo «%s» e non di «%s».
 NsinfoCfgImported = %s parametro/i importato/i.
 NsinfoCfgSkipped = %s parametro/i ignorato/i (fuori dal modulo).
+NsinfoCfgReset = %s parametro/i azzerato/i (assenti dal file).
 NsinfoCfgImportHelp = Sono importati solo i parametri il cui nome inizia con %s; quelli già presenti vengono sostituiti.
 NsinfoCfgCount = %s parametro/i salvato/i in questo modulo, di cui %s sensibile/i (password, chiave, token).
 NsinfoCfgShowDetail = Mostra il dettaglio dei parametri (per scegliere quelli da esportare)

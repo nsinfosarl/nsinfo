@@ -1,5 +1,9 @@
 # CHANGELOG NSINFO FOR [DOLIBARR ERP CRM](https://www.dolibarr.org)
 
+## 24.0.9 - 29/11/2026
+- Code : derniers commentaires traduits en français
+- Langues : message « paramètre(s) remis à zéro » de la sauvegarde des paramètres traduit en allemand, espagnol et italien (clé NsinfoCfgReset)
+
 ## 24.0.8 - 28/11/2026
 - Fichiers de langue : commentaires traduits en français
 

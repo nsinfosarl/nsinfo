@@ -155,6 +155,7 @@ NsinfoCfgInvalid = Archivo no válido: no es una copia de parámetros de un mód
 NsinfoCfgOtherModule = Este archivo es la copia del módulo «%s» y no de «%s».
 NsinfoCfgImported = %s parámetro(s) importado(s).
 NsinfoCfgSkipped = %s parámetro(s) ignorado(s) (fuera del módulo).
+NsinfoCfgReset = %s parámetro(s) restablecido(s) a cero (ausentes del archivo).
 NsinfoCfgImportHelp = Solo se importan los parámetros cuyo nombre empieza por %s; los ya presentes se reemplazan.
 NsinfoCfgCount = %s parámetro(s) guardado(s) en este módulo, de ellos %s sensible(s) (contraseña, clave, token).
 NsinfoCfgShowDetail = Mostrar el detalle de los parámetros (para elegir los que exportar)
