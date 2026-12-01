@@ -17,7 +17,7 @@
  */
 
 /**
- * \file    lib/pagination.lib.php
+ * \file    nsinfo/lib/pagination.lib.php
  * \ingroup nsinfo
  * \brief   Fichiers de bibliothèque avec les fonctions communes à la pagination NSINFO
  */

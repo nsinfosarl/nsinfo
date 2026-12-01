@@ -17,7 +17,7 @@
  */
 
 /**
- * \file    core/tpl/medias/medias_gallery_modal.tpl.php
+ * \file    nsinfo/core/tpl/medias/medias_gallery_modal.tpl.php
  * \ingroup nsinfo
  * \brief   Galerie de médias NSINFO : affiche la fenêtre modale #media_gallery.
  *

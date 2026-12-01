@@ -17,7 +17,7 @@
  */
 
 /**
- * \file    core/tpl/documents/documents_action.tpl.php
+ * \file    nsinfo/core/tpl/documents/documents_action.tpl.php
  * \ingroup nsinfo
  * \brief   Page modèle pour l'action sur les documents.
  */

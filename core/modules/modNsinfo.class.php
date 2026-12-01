@@ -22,7 +22,7 @@
  * 	\defgroup   nsinfo     Module Nsinfo
  *  \brief      Descripteur du module Nsinfo.
  *
- *  \file       htdocs/nsinfo/core/modules/modNsinfo.class.php
+ *  \file       nsinfo/core/modules/modNsinfo.class.php
  *  \ingroup    nsinfo
  *  \brief      Fichier de description et d'activation du module Nsinfo
  */

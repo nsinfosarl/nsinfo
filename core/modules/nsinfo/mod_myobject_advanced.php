@@ -21,7 +21,7 @@
  */
 
 /**
- * \file       htdocs/core/modules/nsinfo/mod_myobject_advanced.php
+ * \file       nsinfo/core/modules/nsinfo/mod_myobject_advanced.php
  * \ingroup    nsinfo
  * \brief      Fichier contenant la classe du modèle de numérotation avancé de MyObject
  */

@@ -17,7 +17,7 @@
  */
 
 /**
- * \file    core/tpl/utils/confirmation_view.tpl.php
+ * \file    nsinfo/core/tpl/utils/confirmation_view.tpl.php
  * \ingroup nsinfo
  * \brief   Page modèle de la vue de confirmation
  */

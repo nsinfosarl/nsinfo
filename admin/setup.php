@@ -17,9 +17,9 @@
  */
 
 /**
- * \file    gmao/admin/setup.php
- * \ingroup gmao
- * \brief   Page de configuration de Gmao.
+ * \file    nsinfo/admin/setup.php
+ * \ingroup nsinfo
+ * \brief   Page de configuration de Nsinfo.
  */
 
 // Charger l'environnement Dolibarr

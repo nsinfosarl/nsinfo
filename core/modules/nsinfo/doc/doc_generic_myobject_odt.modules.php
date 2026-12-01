@@ -22,7 +22,7 @@
  */
 
 /**
- *	\file       htdocs/core/modules/nsinfo/doc/doc_generic_myobject_odt.modules.php
+ *	\file       nsinfo/core/modules/nsinfo/doc/doc_generic_myobject_odt.modules.php
  *	\ingroup    nsinfo
  *	\brief      Fichier de classe de génération des documents ODT pour les myobjects
  */
@@ -260,7 +260,7 @@ class doc_generic_myobject_odt extends ModelePDFMyObject
 
 			if (file_exists($dir))
 			{
-				//print "srctemplatepath=".$srctemplatepath;	// Src filename
+				//print "srctemplatepath=".$srctemplatepath;	// Nom du fichier source
 				$newfile = basename($srctemplatepath);
 				$newfiletmp = preg_replace('/\.od(t|s)/i', '', $newfile);
 				$newfiletmp = preg_replace('/template_/i', '', $newfiletmp);

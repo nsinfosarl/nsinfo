@@ -26,7 +26,7 @@
  */
 
 /**
- *  \file       nsinfo/core/modules/nsinfo/doc/pdf_standard.modules.php
+ *  \file       nsinfo/core/modules/nsinfo/doc/pdf_standard_myobject.modules.php
  *  \ingroup    nsinfo
  *  \brief      Fichier de classe de génération de document à partir du modèle standard
  */
@@ -122,7 +122,7 @@ class pdf_standard_myobject extends ModelePDFMyObject
 	public $emetteur;
 
 	/**
-	 * @var bool Situation invoice type
+	 * @var bool Type de facture de situation
 	 */
 	public $situationinvoice;
 
@@ -150,7 +150,7 @@ class pdf_standard_myobject extends ModelePDFMyObject
 		$this->description = $langs->trans('DocumentModelStandardPDF');
 		$this->update_main_doc_field = 1; // Enregistre le nom du fichier généré comme document principal lors de la génération avec ce modèle
 
-		// Dimension page
+		// Dimension de la page
 		$this->type = 'pdf';
 		$formatarray = pdf_getFormat();
 		$this->page_largeur = $formatarray['width'];
@@ -253,7 +253,7 @@ class pdf_standard_myobject extends ModelePDFMyObject
 	                $pdir[1] = get_exdir(0, 0, 0, 0, $objphoto, 'product').dol_sanitizeFileName($objphoto->ref).'/';
 	            } else {
 	                $pdir[0] = get_exdir(0, 0, 0, 0, $objphoto, 'product').dol_sanitizeFileName($objphoto->ref).'/'; // par défaut
-	                $pdir[1] = get_exdir($objphoto->id, 2, 0, 0, $objphoto, 'product').$objphoto->id."/photos/"; // alternative
+	                $pdir[1] = get_exdir($objphoto->id, 2, 0, 0, $objphoto, 'product').$objphoto->id."/photos/"; // variante
 	            }
 
 	            $arephoto = false;
@@ -1197,11 +1197,11 @@ class pdf_standard_myobject extends ModelePDFMyObject
 	        'title' => array(
 	            'textkey' => 'yourLangKey', // si pas de libellé, yourLangKey sera traduit pour remplacer le libellé
 	            'label' => ' ', // le libellé final : utilisé pour le texte final généré
-	            'align' => 'L', // text alignement :  R,C,L
+	            'align' => 'L', // alignement du texte :  R,C,L
 	            'padding' => array(0.5,0.5,0.5,0.5), // Comme en css : 0 => haut, 1 => droite, 2 => bas, 3 => gauche
 	        ),
 	        'content' => array(
-	            'align' => 'L', // text alignement :  R,C,L
+	            'align' => 'L', // alignement du texte :  R,C,L
 	            'padding' => array(0.5,0.5,0.5,0.5), // Comme en css : 0 => haut, 1 => droite, 2 => bas, 3 => gauche
 	        ),
 	    );

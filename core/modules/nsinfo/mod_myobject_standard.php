@@ -18,7 +18,7 @@
  */
 
 /**
- *  \file       htdocs/core/modules/nsinfo/mod_myobject_standard.php
+ *  \file       nsinfo/core/modules/nsinfo/mod_myobject_standard.php
  *  \ingroup    nsinfo
  *  \brief      Fichier de classe de gestion des règles de numérotation standard de MyObject
  */

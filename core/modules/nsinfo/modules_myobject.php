@@ -23,7 +23,7 @@
  */
 
 /**
- *  \file			htdocs/core/modules/nsinfo/modules_myobject.php
+ *  \file			nsinfo/core/modules/nsinfo/modules_myobject.php
  *  \ingroup		nsinfo
  *  \brief			Fichier contenant la classe mère des modèles de documents et la classe mère des modèles de numérotation des myobjects
  */

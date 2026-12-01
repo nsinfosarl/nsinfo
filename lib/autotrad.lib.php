@@ -160,7 +160,7 @@ function nsinfoTradProviders()
  * Liens d'un fournisseur (créer le compte / obtenir la clé, documentation), toujours ouverts dans un nouvel onglet
  *
  * @param	array<string,mixed>	$provider	Définition du fournisseur (voir nsinfoTradProviders())
- * @param	Translate			$langs		Translate
+ * @param	Translate			$langs		Objet de traduction
  * @return	string				HTML
  */
 function nsinfoTradLinksHtml($provider, $langs)

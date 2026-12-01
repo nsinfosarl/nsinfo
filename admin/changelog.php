@@ -17,9 +17,9 @@
  */
 
 /**
- * \file    dpersoplus/admin/about.php
- * \ingroup dpersoplus
- * \brief   Page À propos du module dpersoplus.
+ * \file    nsinfo/admin/changelog.php
+ * \ingroup nsinfo
+ * \brief   Page ChangeLog du module Nsinfo.
  */
 
 // Charge l'environnement Dolibarr

@@ -17,7 +17,7 @@
 
 /**
  * \file    nsinfo/admin/trad_module.php
- * \ingroup toolsdolistore
+ * \ingroup nsinfo
  * \brief   Réglage de la traduction automatique, partagé par les modules NS INFO : page appelée avec ?namemodule=<module> (API de traduction choisie dans une liste, ses réglages et ses conditions d'utilisation)
  */
 

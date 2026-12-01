@@ -1,11 +1,9 @@
 # CHANGELOG NSINFO FOR [DOLIBARR ERP CRM](https://www.dolibarr.org)
 
-## 24.0.9 - 29/11/2026
-- Code : derniers commentaires traduits en français
+## 24.0.10 - 01/12/2026
+- Modules NSINFO (onglet « Activés ») : un clic sur le nom du module ou sur la nouvelle colonne « Réglages » ouvre la page de réglages du module dans un nouvel onglet
 - Langues : message « paramètre(s) remis à zéro » de la sauvegarde des paramètres traduit en allemand, espagnol et italien (clé NsinfoCfgReset)
-
-## 24.0.8 - 28/11/2026
-- Fichiers de langue : commentaires traduits en français
+- Code et fichiers de langue : commentaires traduits en français, en-têtes de fichiers corrigés (nom de fichier et module)
 
 ## 24.0.7 - 25/11/2026
 - Code : commentaires traduits en français

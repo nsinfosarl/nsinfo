@@ -30,7 +30,7 @@ class Nsinfo
             'ES', // Espagne
             'FI', // Finlande
             'FR', // France
-//            'GB', // United Kingdom
+//            'GB', // Royaume-Uni
             'GR', // Grèce
             'HR', // Croatie
             'NL', // Pays-Bas
@@ -43,14 +43,14 @@ class Nsinfo
             'LV', // Lettonie
             'MC', // Monaco - inclus dans la France
             'MT', // Malte
-            //'NO',	// Norway
+            //'NO',	// Norvège
             'PL', // Pologne
             'PT', // Portugal
             'RO', // Roumanie
             'SE', // Suède
             'SK', // Slovaquie
             'SI', // Slovénie
-            // 'UK', // United Kingdom
+            // 'UK', // Royaume-Uni
             //'CH',	// Suisse - non, la Suisse ne fait pas partie de la CEE
         );
         if (!empty(getDolGlobalString('MAIN_COUNTRIES_IN_EEC')))

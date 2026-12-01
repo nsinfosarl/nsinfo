@@ -16,7 +16,7 @@
  */
 
 /**
- * \file    lib/medias.lib.php
+ * \file    nsinfo/lib/medias.lib.php
  * \ingroup nsinfo
  * \brief   Fichiers de bibliothèque avec les fonctions communes aux médias NSINFO
  */
@@ -111,9 +111,9 @@ function nsinfo_get_thumb_name(string $filename, string $modulepart, string $thu
  * @param  string $modulepart Nom du module
  * @param  string $sdir       Chemin du répertoire contenant les fichiers de transit de la galerie
  * @param  string $size       Taille des médias (mini ou small)
- * @param  int    $maxHeight  Media max height
- * @param  int    $maxWidth   Media max width
- * @param  int    $offset     Media gallery offset page
+ * @param  int    $maxHeight  Hauteur max du média
+ * @param  int    $maxWidth   Largeur max du média
+ * @param  int    $offset     Décalage de page de la galerie de médias
  */
 function nsinfo_show_medias(string $modulepart, string $sdir = '', string $size = 'small', int $maxHeight = 80, int $maxWidth = 80, int $offset = 1): void
 {

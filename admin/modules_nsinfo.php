@@ -327,6 +327,28 @@ function nsinfoModsFilterSort($list)
 }
 
 /**
+ * URL de la page de réglages d'un module, lue dans son config_page_url (comme la liste des modules de Dolibarr)
+ *
+ * @param	DolibarrModules	$objMod	Descripteur du module
+ * @return	string					URL de la page de réglages, vide si le module n'en a pas
+ */
+function nsinfoModsSetupUrl($objMod)
+{
+	if (empty($objMod->config_page_url)) {
+		return '';
+	}
+	$pages = is_array($objMod->config_page_url) ? $objMod->config_page_url : array($objMod->config_page_url);
+	$page = (string) reset($pages);
+	if ($page === '') {
+		return '';
+	}
+	if (preg_match('/^([^@]+)@([^@]+)$/i', $page, $regs)) {
+		return dol_buildpath('/'.$regs[2].'/admin/'.$regs[1], 1);
+	}
+	return DOL_URL_ROOT.'/admin/'.$page;
+}
+
+/**
  * Affiche une liste de modules (activés ou désactivés) au format des listes de Dolibarr : ligne de recherche, titres triables
  *
  * @param	DolibarrModules[]	$list		Descripteurs à afficher (classe => objet), déjà filtrés et triés
@@ -341,7 +363,7 @@ function nsinfoModsTable($list, $on, $self, $confirmjs)
 
 	$url = dol_buildpath('/nsinfo/admin/modules_nsinfo.php', 1);
 	$param = '&sub='.urlencode($sub).($search_name !== '' ? '&search_name='.urlencode($search_name) : '').($search_version !== '' ? '&search_version='.urlencode($search_version) : '');
-	$nbcol = $on ? 7 : 6;
+	$nbcol = $on ? 8 : 6;
 
 	print '<form method="GET" action="'.dol_escape_htmltag($url).'" name="nsinfomods">';
 	print '<input type="hidden" name="sub" value="'.dol_escape_htmltag($sub).'">';
@@ -356,7 +378,7 @@ function nsinfoModsTable($list, $on, $self, $confirmjs)
 	print '<td class="liste_titre center"><input type="text" class="flat width50" name="search_version" value="'.dol_escape_htmltag($search_version).'"></td>';
 	print '<td class="liste_titre"></td><td class="liste_titre"></td><td class="liste_titre"></td>';
 	if ($on) {
-		print '<td class="liste_titre"></td>';
+		print '<td class="liste_titre"></td><td class="liste_titre"></td>';
 	}
 	print '<td class="liste_titre center maxwidthsearch">'.$form->showFilterButtons().'</td>';
 	print '</tr>';
@@ -369,6 +391,7 @@ function nsinfoModsTable($list, $on, $self, $confirmjs)
 	print_liste_field_titre('NsinfoModsDateUpdate', $url, 'date_update', '', $param, '', $sortfield, $sortorder, 'center ');
 	print_liste_field_titre('NsinfoModsDateReload', $url, 'date_reload', '', $param, '', $sortfield, $sortorder, 'center ');
 	if ($on) {
+		print_liste_field_titre('NsinfoModsSetup', $url, '', '', $param, '', $sortfield, $sortorder, 'center ');
 		print_liste_field_titre('NsinfoModsReload', $url, '', '', $param, '', $sortfield, $sortorder, 'center ');
 	}
 	print_liste_field_titre('Status', $url, '', '', $param, '', $sortfield, $sortorder, 'center ');
@@ -386,7 +409,13 @@ function nsinfoModsTable($list, $on, $self, $confirmjs)
 		} else {
 			print img_object('', 'generic', 'class="pictofixedwidth"');
 		}
-		print '<strong>'.dol_escape_htmltag($objMod->getName()).'</strong>';
+		// Page de réglages du module (ouverte dans un nouvel onglet), seulement pour un module activé
+		$setupurl = $on ? nsinfoModsSetupUrl($objMod) : '';
+		if ($setupurl) {
+			print '<a href="'.dol_escape_htmltag($setupurl).'" target="_blank" rel="noopener" title="'.dol_escape_htmltag($langs->trans('NsinfoModsSetupOpen')).'"><strong>'.dol_escape_htmltag($objMod->getName()).'</strong></a>';
+		} else {
+			print '<strong>'.dol_escape_htmltag($objMod->getName()).'</strong>';
+		}
 		print '<br><span class="opacitymedium small" title="'.dol_escape_htmltag($objMod->getDesc()).'">'.dol_escape_htmltag($modules[$class]['dir']).' - '.dol_escape_htmltag(dol_trunc($objMod->getDesc(), 70)).'</span></td>';
 		print '<td class="center nowraponall">'.dol_escape_htmltag($objMod->getVersion()).'</td>';
 		foreach (array('date_install', 'date_update', 'date_reload') as $field) {
@@ -394,6 +423,13 @@ function nsinfoModsTable($list, $on, $self, $confirmjs)
 			print '<td class="center nowraponall">'.($date ? dol_print_date($date, 'dayhourreduceformat') : '<span class="opacitymedium">-</span>').'</td>';
 		}
 		if ($on) {
+			print '<td class="center">';
+			if ($setupurl) {
+				print '<a href="'.dol_escape_htmltag($setupurl).'" target="_blank" rel="noopener" title="'.dol_escape_htmltag($langs->trans('NsinfoModsSetupOpen')).'">'.nsinfoFaIcon('cogs', '#5A2D82').'</a>';
+			} else {
+				print '<span class="opacitymedium">-</span>';
+			}
+			print '</td>';
 			print '<td class="center"><a class="reposition" href="'.$self.'&action=reload&mod='.urlencode($class).'" title="'.dol_escape_htmltag($langs->trans('NsinfoModsReloadOne')).'">'.nsinfoFaIcon('rotate', '#3879B2').'</a></td>';
 		}
 		print '<td class="center">';

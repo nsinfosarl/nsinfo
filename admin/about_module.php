@@ -17,7 +17,7 @@
  */
 
 /**
- * \file    nsinfo/admin/about.php
+ * \file    nsinfo/admin/about_module.php
  * \ingroup nsinfo
  * \brief   Page À propos du module Nsinfo.
  */

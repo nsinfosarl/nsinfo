@@ -17,7 +17,7 @@
  */
 
 /**
- * \file    core/tpl/medias/medias_gallery_actions.tpl.php
+ * \file    nsinfo/core/tpl/medias/medias_gallery_actions.tpl.php
  * \ingroup nsinfo
  * \brief   Galerie de médias NSINFO : traite les sous-actions sur les médias (envoi, lien,
  *          favori, délier, supprimer, pagination). À inclure depuis la
