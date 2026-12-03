@@ -34,7 +34,7 @@ NSINFOAboutDescDolistore=Encuentre todos nuestros módulos en el
 NSINFOChangeLog=ChangeLog
 
 #
-# Página de administración
+# Page d'administration
 #
 NsinfoSetup = Configuración del módulo Nsinfo
 
@@ -44,19 +44,19 @@ NSINFO_VERSIONMODULE=Mostrar la versión del módulo (si es posible)
 NSINFO_LASTVERSION=Desactivar la búsqueda de la versión de los módulos
 
 #
-# Página Acerca de
+# Page À propos
 #
 About = Acerca de
 NsinfoAbout = Acerca de Nsinfo
 NsinfoAboutPage = Página acerca de Nsinfo
 
 #
-# Página de ejemplo
+# Page d'exemple
 #
 MyPageName = Nombre de mi página
 
 #
-# Widget de ejemplo
+# Widget d'exemple
 #
 MyWidget = Mi widget
 MyWidgetDescription = Descripción de mi widget

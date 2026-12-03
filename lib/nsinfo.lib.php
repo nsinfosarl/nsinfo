@@ -349,6 +349,10 @@ function nsinfoGiveRights($targetuser, $rights)
  */
 function nsinfoDolibarrFontAwesomeVersion()
 {
+	static $found = null;	// appelée pour chaque picto (nsinfoFaIcon) : le dossier du thème n'est lu qu'une fois par page
+	if ($found !== null) {
+		return $found;
+	}
 	$found = 0;
 	foreach (glob(DOL_DOCUMENT_ROOT.'/theme/common/fontawesome-*', GLOB_ONLYDIR) ?: array() as $dir) {
 		if (preg_match('/fontawesome-(\d+)$/', $dir, $m)) {

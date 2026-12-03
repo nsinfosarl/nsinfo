@@ -1,5 +1,9 @@
 # CHANGELOG NSINFO FOR [DOLIBARR ERP CRM](https://www.dolibarr.org)
 
+## 24.0.11 - 03/12/2026
+- Temps de chargement : version du Font Awesome de Dolibarr lue une seule fois par page (nsinfoDolibarrFontAwesomeVersion, appelée pour chaque picto par nsinfoFaIcon), au lieu d'une lecture du dossier du thème à chaque picto
+- Code et fichiers de langue : commentaires traduits en français
+
 ## 24.0.10 - 01/12/2026
 - Modules NSINFO (onglet « Activés ») : un clic sur le nom du module ou sur la nouvelle colonne « Réglages » ouvre la page de réglages du module dans un nouvel onglet
 - Langues : message « paramètre(s) remis à zéro » de la sauvegarde des paramètres traduit en allemand, espagnol et italien (clé NsinfoCfgReset)

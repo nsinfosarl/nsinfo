@@ -14,7 +14,7 @@
 # along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
 #
-# Allgemein
+# Général
 #
 
 # Libellé du module 'ModuleNsinfoName'
@@ -34,7 +34,7 @@ NSINFOAboutDescDolistore=Alle unsere Module finden Sie im
 NSINFOChangeLog=ChangeLog
 
 #
-# Verwaltungsseite
+# Page d'administration
 #
 NsinfoSetup = Konfiguration des Moduls Nsinfo
 
@@ -44,19 +44,19 @@ NSINFO_VERSIONMODULE=Modulversion anzeigen (falls möglich)
 NSINFO_LASTVERSION=Suche nach der Version der Module deaktivieren
 
 #
-# Seite Über
+# Page À propos
 #
 About = Über
 NsinfoAbout = Über Nsinfo
 NsinfoAboutPage = Seite Über Nsinfo
 
 #
-# Beispielseite
+# Page d'exemple
 #
 MyPageName = Name meiner Seite
 
 #
-# Beispiel-Widget
+# Widget d'exemple
 #
 MyWidget = Mein Widget
 MyWidgetDescription = Beschreibung meines Widgets

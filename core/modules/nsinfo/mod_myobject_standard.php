@@ -93,7 +93,7 @@ class mod_myobject_standard extends ModeleNumRefMyObject
 			$sql .= " AND entity = ".$conf->entity;
 		}
 		elseif ($object->ismultientitymanaged == 2) {
-			// TODO
+			// À FAIRE
 		}
 
 		$resql = $db->query($sql);
@@ -131,7 +131,7 @@ class mod_myobject_standard extends ModeleNumRefMyObject
 			$sql .= " AND entity = ".$conf->entity;
 		}
 		elseif ($object->ismultientitymanaged == 2) {
-			// TODO
+			// À FAIRE
 		}
 
 		$resql = $db->query($sql);
