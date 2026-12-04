@@ -28,6 +28,8 @@ NSINFOAboutDesc2=<br>Dokumentation der Module <b><a href="https://www.ns-info.fr
 NSINFOAboutDesc3=<br>Für kaufmännische oder technische Fragen oder Rückmeldungen,
 NSINFOAboutDesc4=<br>kontaktieren Sie uns unter <b><a href="mailto:contact@ns-info.fr">contact@ns-info.fr</a></b> oder
 NSINFOAboutDesc45=<b>unseren Support</b>
+# Mention propre au module GMAO (page À propos), ici pour les versions de gmao qui n'ont pas cette clé
+NSINFOAboutDesc5=<br><br>Unter Mitwirkung von Régis Pailhes (<a href="http://adeo-expo.com/" target="_blank">ADEO EXPO</a>)
 
 NSINFOAboutDescDolistore=Alle unsere Module finden Sie im
 
