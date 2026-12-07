@@ -185,3 +185,8 @@ NsinfoModsDateInstall = Installation
 NsinfoModsDateUpdate = Update
 NsinfoModsDateReload = Reactivation
 NsinfoModsDir = Folder
+
+MAIN_MAIL_ADD_INLINE_IMAGES_IF_DATA=E-mails: attach the images pasted into the text (signatures)
+MAIN_MAIL_ADD_INLINE_IMAGES_IF_DATA_Tooltip=Images pasted into the editor (data:image base64), for example a signature logo, are attached to the e-mail instead of staying in the text: Outlook and Gmail display them (otherwise a red cross box). Dolibarr constant MAIN_MAIL_ADD_INLINE_IMAGES_IF_DATA.
+MAIN_MAIL_ADD_INLINE_IMAGES_IF_IN_MEDIAS=E-mails: attach the images from the media directory
+MAIN_MAIL_ADD_INLINE_IMAGES_IF_IN_MEDIAS_Tooltip=Images inserted from the Dolibarr media directory (viewimage.php?modulepart=medias) are attached to the e-mail: the recipient does not have to download them from this Dolibarr. Dolibarr constant MAIN_MAIL_ADD_INLINE_IMAGES_IF_IN_MEDIAS.

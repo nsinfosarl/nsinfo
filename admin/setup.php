@@ -79,6 +79,9 @@ $arrayofparameters = array(
 	'NSINFO_LASTVERSION'			=> array('type' => 'bool'),
 	'NSINFO_CSSSTATUS'			=> array('type' => 'bool'),
 	'NSINFO_MENUMINIMIZED_SUBMENU'	=> array('type' => 'bool'),
+	// Constantes de Dolibarr : images des courriels jointes au message (cid) au lieu d'être laissées dans le texte (Outlook)
+	'MAIN_MAIL_ADD_INLINE_IMAGES_IF_DATA'		=> array('type' => 'bool', 'Tooltip' => 1),
+	'MAIN_MAIL_ADD_INLINE_IMAGES_IF_IN_MEDIAS'	=> array('type' => 'bool', 'Tooltip' => 1),
 	'TABFIN1' 						=> array('type' => 'tabfin'),
 
 );

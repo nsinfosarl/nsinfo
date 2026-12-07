@@ -185,3 +185,8 @@ NsinfoModsDateInstall = Installation
 NsinfoModsDateUpdate = Aktualisierung
 NsinfoModsDateReload = Reaktivierung
 NsinfoModsDir = Ordner
+
+MAIN_MAIL_ADD_INLINE_IMAGES_IF_DATA=E-Mails: in den Text eingefügte Bilder an die Nachricht anhängen (Signaturen)
+MAIN_MAIL_ADD_INLINE_IMAGES_IF_DATA_Tooltip=In den Editor eingefügte Bilder (data:image base64), zum Beispiel ein Signaturlogo, werden an die E-Mail angehängt, statt im Text zu bleiben: Outlook und Gmail zeigen sie an (sonst ein Kästchen mit rotem Kreuz). Dolibarr-Konstante MAIN_MAIL_ADD_INLINE_IMAGES_IF_DATA.
+MAIN_MAIL_ADD_INLINE_IMAGES_IF_IN_MEDIAS=E-Mails: Bilder aus den Medien an die Nachricht anhängen
+MAIN_MAIL_ADD_INLINE_IMAGES_IF_IN_MEDIAS_Tooltip=Aus den Dolibarr-Medien eingefügte Bilder (viewimage.php?modulepart=medias) werden an die E-Mail angehängt: Der Empfänger muss sie nicht von diesem Dolibarr herunterladen. Dolibarr-Konstante MAIN_MAIL_ADD_INLINE_IMAGES_IF_IN_MEDIAS.

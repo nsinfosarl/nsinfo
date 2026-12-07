@@ -188,3 +188,8 @@ NsinfoModsDateInstall = Installation
 NsinfoModsDateUpdate = Mise à jour
 NsinfoModsDateReload = Réactivation
 NsinfoModsDir = Dossier
+
+MAIN_MAIL_ADD_INLINE_IMAGES_IF_DATA=Courriels : joindre au message les images collées dans le texte (signatures)
+MAIN_MAIL_ADD_INLINE_IMAGES_IF_DATA_Tooltip=Les images collées dans l'éditeur (data:image base64), par exemple le logo d'une signature, sont jointes au courriel au lieu d'être laissées dans le texte : Outlook et Gmail les affichent (sinon carré à croix rouge). Constante Dolibarr MAIN_MAIL_ADD_INLINE_IMAGES_IF_DATA.
+MAIN_MAIL_ADD_INLINE_IMAGES_IF_IN_MEDIAS=Courriels : joindre au message les images des médias
+MAIN_MAIL_ADD_INLINE_IMAGES_IF_IN_MEDIAS_Tooltip=Les images insérées depuis les médias de Dolibarr (viewimage.php?modulepart=medias) sont jointes au courriel : le destinataire n'a pas à les télécharger depuis ce Dolibarr. Constante Dolibarr MAIN_MAIL_ADD_INLINE_IMAGES_IF_IN_MEDIAS.

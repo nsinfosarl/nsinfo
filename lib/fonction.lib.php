@@ -58,7 +58,7 @@ function nsSendMail($object, $diroutput, $outputlangs, $modelmail, $socpeople=''
 
 		$sendTopic = make_substitutions($sendTopicTmp, $substitutionarray, $outputlangs, 0);
 
-		//replace (__REF_CLIENT__) par vide si ecore présent après la substitution
+		//remplace (__REF_CLIENT__) par vide s'il est encore présent après la substitution
 		$sendTopic = str_replace('( __REF_CLIENT__ )', '', $sendTopic);
 
 		$content = $outputlangs->transnoentitiesnoconv($arraymessage->content);

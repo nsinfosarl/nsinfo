@@ -27,7 +27,7 @@
  * Global     : $conf, $db, $hookmanager, $langs, $user,
  * Paramètres : $action,
  * Objets     : $object, $document
- * Variable   : $permissiontoadd, $permissiontodelete, $shouldRedirect (optional)
+ * Variable   : $permissiontoadd, $permissiontodelete, $shouldRedirect (facultatif)
  */
 
 require_once DOL_DOCUMENT_ROOT . '/core/lib/functions2.lib.php';
