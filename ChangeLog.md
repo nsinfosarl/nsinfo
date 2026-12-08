@@ -2,11 +2,8 @@
 
 ## 24.1.0 - 08/12/2026
 - Configuration > Modules (Modules/applications disponibles) : logo du framework à droite de la barre de filtres, accès rapide aux réglages de NSINFO - Framework (hook adminmodules)
-- Code : en-tête de css/nsinfostatus.css.php corrigé, commentaire « Box d'exemple » traduit
-
-## 24.0.13 - 07/12/2026
 - Réglages : deux options pour les courriels, « joindre au message les images collées dans le texte » (signatures avec logo collé : plus de carré à croix rouge dans Outlook) et « joindre au message les images des médias » ; elles activent les constantes Dolibarr MAIN_MAIL_ADD_INLINE_IMAGES_IF_DATA et MAIN_MAIL_ADD_INLINE_IMAGES_IF_IN_MEDIAS
-- Code : commentaires traduits en français
+- Code : commentaires traduits en français, en-tête de css/nsinfostatus.css.php corrigé
 
 ## 24.0.12 - 04/12/2026
 - Page À propos du module GMAO : mention « Avec la participation de Régis Pailhes (ADEO EXPO) » de nouveau affichée avec les anciennes versions de GMAO (texte fourni par NSINFO dans les cinq langues)
