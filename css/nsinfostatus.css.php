@@ -16,7 +16,7 @@
  */
 
 /**
- * \file    nsinfo/css/nsinfo.css.php
+ * \file    nsinfo/css/nsinfostatus.css.php
  * \ingroup nsinfo
  * \brief   Fichier CSS du module Nsinfo.
  */

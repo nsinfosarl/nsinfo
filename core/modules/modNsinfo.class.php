@@ -70,7 +70,12 @@ class modNsinfo extends DolibarrModules
 				'/nsinfo/js/modules/modal.js',
 				'/nsinfo/js/modules/mediaGallery.js',
 				'/nsinfo/js/modules/menu.js',	// Réduction du menu de gauche (nsinfoMenuMinimize)
-			)
+			),
+			// Hooks : logo du framework (accès rapide) sur la page Configuration > Modules
+			'hooks' => array(
+				'data' => array('adminmodules'),
+				'entity' => '0',
+			),
 		);
 		// Répertoires de données à créer à l'activation du module.
 		// Exemple : this->dirs = array("/nsinfo/temp","/nsinfo/subdir");

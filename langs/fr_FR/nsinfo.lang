@@ -59,7 +59,7 @@ NsinfoAboutPage = Page à propos de Nsinfo
 MyPageName = Nom de ma page
 
 #
-# Box d'exemple
+# Boîte d'exemple
 #
 MyWidget = Mon widget
 MyWidgetDescription = Description de mon widget
