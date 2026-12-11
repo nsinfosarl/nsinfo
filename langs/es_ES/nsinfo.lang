@@ -190,3 +190,14 @@ MAIN_MAIL_ADD_INLINE_IMAGES_IF_DATA=Correos: adjuntar al mensaje las imágenes p
 MAIN_MAIL_ADD_INLINE_IMAGES_IF_DATA_Tooltip=Las imágenes pegadas en el editor (data:image base64), por ejemplo el logotipo de una firma, se adjuntan al correo en lugar de quedarse en el texto: Outlook y Gmail las muestran (si no, un cuadro con una cruz roja). Constante de Dolibarr MAIN_MAIL_ADD_INLINE_IMAGES_IF_DATA.
 MAIN_MAIL_ADD_INLINE_IMAGES_IF_IN_MEDIAS=Correos: adjuntar al mensaje las imágenes de los medios
 MAIN_MAIL_ADD_INLINE_IMAGES_IF_IN_MEDIAS_Tooltip=Las imágenes insertadas desde los medios de Dolibarr (viewimage.php?modulepart=medias) se adjuntan al correo: el destinatario no tiene que descargarlas desde este Dolibarr. Constante de Dolibarr MAIN_MAIL_ADD_INLINE_IMAGES_IF_IN_MEDIAS.
+
+# Réglage de type raccourci clavier
+NsinfoShortcutCapture=Capturar
+NsinfoShortcutPropose=Proponer
+NsinfoShortcutPress=Pulse la combinación deseada (Esc para cancelar)…
+NsinfoShortcutBrowser=%s: combinación usada por el navegador
+NsinfoShortcutSystem=%s: combinación usada por el sistema
+NsinfoShortcutDolibarr=%s: combinación usada por Dolibarr (tecla de acceso)
+NsinfoShortcutTyping=%s: añada Ctrl o Alt; si no, la tecla se escribiría en el campo
+NsinfoShortcutFree=%s: combinación libre, guardada
+NsinfoShortcutNone=No hay ninguna combinación libre que proponer

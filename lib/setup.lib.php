@@ -750,6 +750,35 @@ function nsinfoSetup($arrayofparameters)
                     print '</td>';
                     break;
 
+                case "shortcut" :
+                    // Raccourci clavier : capture de la combinaison, contrôle des combinaisons réservées
+                    // (navigateur, système, Dolibarr) et proposition d'une combinaison libre ; enregistrement automatique
+                    $current = getDolGlobalString($key, isset($desc['default']) && is_scalar($desc['default']) ? (string) $desc['default'] : '');
+                    print '<tr class="oddeven"><td>';
+                    print !empty($desc['Tooltip']) ? $form->textwithpicto($langs->transnoentitiesnoconv($key), $langs->trans($key . '_Tooltip')) : $langs->transnoentitiesnoconv($key);
+                    print '</td>';
+                    print '<td>';
+                    print '<form method="post" action="' . $_SERVER['PHP_SELF'] . '" style="display: inline;" class="nsinfo-shortcut">';
+                    print '<input type="hidden" name="token" value="' . $_SESSION['newtoken'] . '">';
+                    print '<input type="hidden" name="action" value="settxt" />';
+                    print '<input type="hidden" name="vartxt" value="' . $key . '" />';
+                    print '<input type="text" name="' . $key . '" value="' . dol_escape_htmltag($current) . '" readonly class="nsinfo-shortcut-value maxwidth150" style="cursor: default; font-family: monospace;"'
+                        . (!empty($desc['candidates']) && is_array($desc['candidates']) ? ' data-candidates="' . dol_escape_htmltag(json_encode(array_values($desc['candidates']))) . '"' : '') . ' />';
+                    print ' <button type="button" class="button smallpaddingimp nsinfo-shortcut-capture"><span class="fa fa-keyboard"></span> ' . dol_escape_htmltag($langs->trans('NsinfoShortcutCapture')) . '</button>';
+                    print ' <button type="button" class="button smallpaddingimp nsinfo-shortcut-propose"><span class="fa fa-magic"></span> ' . dol_escape_htmltag($langs->trans('NsinfoShortcutPropose')) . '</button>';
+                    print ' <span class="nsinfo-shortcut-msg"></span>';
+                    print '</form>';
+                    print '</td><td>';
+                    print '<form method="post" action="' . $_SERVER['PHP_SELF'] . '" style="display: inline;">';
+                    print '<input type="hidden" name="token" value="' . $_SESSION['newtoken'] . '">';
+                    print '<input type="hidden" name="action" value="reset" />';
+                    print '<input type="hidden" name="var" value="' . $key . '" />';
+                    if (!empty($desc['default'])) print '<input type="submit" class="button" value="' . $langs->trans("SetDefault") . '" />';
+                    print '</form>';
+                    print '</td>';
+                    print nsinfoShortcutScript();
+                    break;
+
                 case "textarea" :
                     $size = 0;
                     $size = $desc['size'];
@@ -1653,4 +1682,75 @@ function getVersionModule($namemodule)
 //	return $res;
 //}
 
+/**
+ * Script du type de réglage « shortcut » (une seule fois par page) : capture d'une combinaison de touches,
+ * refus des combinaisons réservées par le navigateur, le système ou Dolibarr, proposition d'une combinaison libre
+ *
+ * Format enregistré : modificateurs dans l'ordre Ctrl, Alt, Shift puis la touche (ex. « Ctrl+Enter », « Alt+Shift+K ») ;
+ * Cmd (Mac) compte comme Ctrl. nsinfoShortcutMatch(event, valeur) (JS) teste un événement clavier.
+ *
+ * @return	string	HTML du script, vide s'il a déjà été écrit
+ */
+function nsinfoShortcutScript()
+{
+	global $langs;
+	static $done = false;
+	if ($done) {
+		return '';
+	}
+	$done = true;
+	$langs->load('nsinfo@nsinfo');
+	$tr = array();
+	foreach (array('NsinfoShortcutPress', 'NsinfoShortcutBrowser', 'NsinfoShortcutSystem', 'NsinfoShortcutDolibarr', 'NsinfoShortcutTyping', 'NsinfoShortcutFree', 'NsinfoShortcutNone') as $k) {
+		$tr[$k] = $langs->transnoentitiesnoconv($k);
+	}
+	return '<script src="' . dol_buildpath('/nsinfo/js/shortcut.js', 1) . '"></script>'
+		. '<script' . (function_exists('getNonce') ? ' nonce="' . getNonce() . '"' : '') . '>
+(function ($) {
+	var tr = ' . json_encode($tr, JSON_HEX_TAG | JSON_HEX_AMP) . ';
+	function msg($f, text, ok) { $f.find(".nsinfo-shortcut-msg").css("color", ok ? "#2e9e4f" : "#d9534f").text(text); }
+	function save($f, c) { $f.find(".nsinfo-shortcut-value").val(c).trigger("change"); msg($f, tr.NsinfoShortcutFree.replace("%s", c), true); }
 
+	/* Capture en cours : annulée par un nouveau clic, par « Proposer », par un clic hors du réglage ou par Échap */
+	var capturing = null;
+	function stop() {
+		if (!capturing) return;
+		$(document).off("keydown.nsinfoshortcut mousedown.nsinfoshortcut");
+		capturing.$btn.prop("disabled", false);
+		msg(capturing.$f, "", true);
+		capturing = null;
+	}
+	$(document).on("click", ".nsinfo-shortcut-capture", function () {
+		stop();
+		var $f = $(this).closest("form"), $btn = $(this);
+		capturing = {$f: $f, $btn: $btn};
+		msg($f, tr.NsinfoShortcutPress, true);
+		$btn.prop("disabled", true);
+		$(document).on("mousedown.nsinfoshortcut", function (e) { if (!$(e.target).closest($f).length) stop(); });
+		$(document).on("keydown.nsinfoshortcut", function (e) {
+			var c = window.nsinfoShortcut.combo(e);
+			if (!c) return;
+			e.preventDefault();
+			e.stopPropagation();
+			stop();
+			if (c === "Escape") return;
+			var r = window.nsinfoShortcut.refusal(c);
+			if (r) { msg($f, tr[r].replace("%s", c), false); return; }
+			save($f, c);
+		});
+	});
+	$(document).on("click", ".nsinfo-shortcut-propose", function () {
+		stop();
+		var $f = $(this).closest("form"), $in = $f.find(".nsinfo-shortcut-value");
+		var list = $in.data("candidates") || window.nsinfoShortcut.candidates, cur = $in.val();
+		/* Combinaison libre suivante, après la combinaison actuelle (un nouveau clic en propose une autre) */
+		var start = (list.indexOf(cur) + 1) % list.length;
+		for (var i = 0; i < list.length; i++) {
+			var c = list[(start + i) % list.length];
+			if (c !== cur && !window.nsinfoShortcut.refusal(c)) { save($f, c); return; }
+		}
+		msg($f, tr.NsinfoShortcutNone, false);
+	});
+})(jQuery);
+</script>';
+}

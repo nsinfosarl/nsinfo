@@ -190,3 +190,14 @@ MAIN_MAIL_ADD_INLINE_IMAGES_IF_DATA=E-mail: allegare al messaggio le immagini in
 MAIN_MAIL_ADD_INLINE_IMAGES_IF_DATA_Tooltip=Le immagini incollate nell'editor (data:image base64), ad esempio il logo di una firma, vengono allegate all'e-mail invece di restare nel testo: Outlook e Gmail le visualizzano (altrimenti un riquadro con una croce rossa). Costante Dolibarr MAIN_MAIL_ADD_INLINE_IMAGES_IF_DATA.
 MAIN_MAIL_ADD_INLINE_IMAGES_IF_IN_MEDIAS=E-mail: allegare al messaggio le immagini dei media
 MAIN_MAIL_ADD_INLINE_IMAGES_IF_IN_MEDIAS_Tooltip=Le immagini inserite dai media di Dolibarr (viewimage.php?modulepart=medias) vengono allegate all'e-mail: il destinatario non deve scaricarle da questo Dolibarr. Costante Dolibarr MAIN_MAIL_ADD_INLINE_IMAGES_IF_IN_MEDIAS.
+
+# Réglage de type raccourci clavier
+NsinfoShortcutCapture=Cattura
+NsinfoShortcutPropose=Proponi
+NsinfoShortcutPress=Premi la combinazione desiderata (Esc per annullare)…
+NsinfoShortcutBrowser=%s: combinazione usata dal browser
+NsinfoShortcutSystem=%s: combinazione usata dal sistema
+NsinfoShortcutDolibarr=%s: combinazione usata da Dolibarr (tasto di accesso)
+NsinfoShortcutTyping=%s: aggiungi Ctrl o Alt, altrimenti il tasto verrebbe scritto nel campo
+NsinfoShortcutFree=%s: combinazione libera, salvata
+NsinfoShortcutNone=Nessuna combinazione libera da proporre
