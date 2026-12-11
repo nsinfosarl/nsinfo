@@ -1702,7 +1702,7 @@ function nsinfoShortcutScript()
 	$langs->load('nsinfo@nsinfo');
 	$tr = array();
 	foreach (array('NsinfoShortcutPress', 'NsinfoShortcutBrowser', 'NsinfoShortcutSystem', 'NsinfoShortcutDolibarr', 'NsinfoShortcutTyping', 'NsinfoShortcutFree', 'NsinfoShortcutNone') as $k) {
-		$tr[$k] = $langs->transnoentitiesnoconv($k);
+		$tr[$k] = $langs->transnoentitiesnoconv($k, '%s');	// %s gardé : remplacé en JS
 	}
 	return '<script src="' . dol_buildpath('/nsinfo/js/shortcut.js', 1) . '"></script>'
 		. '<script' . (function_exists('getNonce') ? ' nonce="' . getNonce() . '"' : '') . '>

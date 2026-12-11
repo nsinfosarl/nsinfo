@@ -1,5 +1,9 @@
 # CHANGELOG NSINFO FOR [DOLIBARR ERP CRM](https://www.dolibarr.org)
 
+## 24.1.1 - 11/12/2026
+- Réglages, type « shortcut » : le message de refus d'une combinaison affiche de nouveau la combinaison tapée (%s gardé dans les textes passés au navigateur)
+- js/shortcut.js : en-tête de copyright complété
+
 ## 24.1.0 - 08/12/2026
 - Réglages : nouveau type « shortcut » (raccourci clavier) : capture de la combinaison, refus des combinaisons utilisées par le navigateur, le système ou Dolibarr (touches d'accès), bouton « Proposer » qui enregistre une combinaison libre ; js/shortcut.js (window.nsinfoShortcut.combo / match / refusal) réutilisable par les modules ; une capture en cours est annulée par un nouveau clic, par « Proposer », par un clic hors du réglage ou par Échap
 - Pages ChangeLog et À propos des modules : descripteur trouvé quelle que soit la casse de son nom de fichier (ex. modProjectPro.class.php)
