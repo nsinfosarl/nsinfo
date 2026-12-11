@@ -62,7 +62,7 @@ dol_include_once('/'.$namemodule.'/core/modules/'.$nameMod.'.class.php');
 
 // Contrôle d'accès
 if ($namemodule == 'gmao') {
-	$permissiontoread=$user->rights->gmao->gmao->admin;
+	$permissiontoread = $user->hasRight('gmao', 'gmao', 'admin');
 	nsinfo_check_access($permissiontoread);
 }
 else if (!nsinfoCanSetup($namemodule)) accessforbidden();	// administrateur ou droit « Réglages du module »
@@ -76,8 +76,8 @@ $supportvalue.= " * Module NSINFO ".$version_nsinfo."<br>";
 $supportvalue.= " * Module : ".$modClass->name." / ".$langs->trans('Module'.$modClass->name.'Name')."<br>";
 $supportvalue.= " * Module version : ".$constantLastVersion."<br>";
 $supportvalue.= " * Dolibarr version : ".DOL_VERSION."<br>";
-$supportvalue.= " * Dolibarr version installation initiale : ".$conf->global->MAIN_VERSION_LAST_INSTALL."<br>";
-$supportvalue.= " * Option colonne sélection à gauche : ".(isset($conf->global->MAIN_CHECKBOX_LEFT_COLUMN) && (!empty($conf->global->MAIN_CHECKBOX_LEFT_COLUMN)) ? $conf->global->MAIN_CHECKBOX_LEFT_COLUMN : 0)."<br>";
+$supportvalue.= " * Dolibarr version installation initiale : ".getDolGlobalString('MAIN_VERSION_LAST_INSTALL')."<br>";
+$supportvalue.= " * Option colonne sélection à gauche : ".getDolGlobalInt('MAIN_CHECKBOX_LEFT_COLUMN')."<br>";
 $supportvalue.= " * Version PHP : ".PHP_VERSION."<br>";
 $supportvalue.= " *****/"."<br>";
 $supportvalue.= "Description de votre problème :"."<br>";

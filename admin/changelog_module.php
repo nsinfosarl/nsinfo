@@ -54,7 +54,7 @@ $modM = ucfirst($namemodule);
 
 // Contrôle d’accès
 if ($namemodule == 'gmao') {
-	$permissiontoread=$user->rights->gmao->gmao->admin;
+	$permissiontoread = $user->hasRight('gmao', 'gmao', 'admin');
 	nsinfo_check_access($permissiontoread);
 }
 else if (!nsinfoCanSetup($namemodule)) accessforbidden();	// administrateur ou droit « Réglages du module »
