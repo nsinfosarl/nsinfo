@@ -1,6 +1,7 @@
 # CHANGELOG NSINFO FOR [DOLIBARR ERP CRM](https://www.dolibarr.org)
 
 ## 24.1.0 - 08/12/2026
+- Pages ChangeLog et À propos des modules : descripteur trouvé quelle que soit la casse de son nom de fichier (ex. modProjectPro.class.php)
 - Pages ChangeLog et À propos des modules : constantes lues par getDolGlobalString() / getDolGlobalInt() et droit de la GMAO par hasRight() (plus d'accès direct à $conf->global ni à $user->rights)
 - Configuration > Modules (Modules/applications disponibles) : logo du framework à droite de la barre de filtres, accès rapide aux réglages de NSINFO - Framework (hook adminmodules)
 - Réglages : deux options pour les courriels, « joindre au message les images collées dans le texte » (signatures avec logo collé : plus de carré à croix rouge dans Outlook) et « joindre au message les images des médias » ; elles activent les constantes Dolibarr MAIN_MAIL_ADD_INLINE_IMAGES_IF_DATA et MAIN_MAIL_ADD_INLINE_IMAGES_IF_IN_MEDIAS

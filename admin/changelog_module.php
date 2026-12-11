@@ -96,9 +96,16 @@ if ($namemodule == 'nsinfo') $picto = "object_nsinfo.png@{$namemodule}";
 
 print dol_get_fiche_head($head, 'changelog', $langs->trans("ChangeLog"), -1, $picto);
 
-dol_include_once('/'.$namemodule.'/core/modules/mod'.ucfirst($namemodule).'.class.php');
-
 $nameMod = "mod".$modM;
+// Descripteur dont le nom de fichier a une autre casse que ucfirst(module) (ex. modProjectPro.class.php)
+foreach ((glob(dol_buildpath('/'.$namemodule.'/core/modules/', 0).'mod*.class.php') ?: array()) as $tmpfile) {
+	if (strtolower(basename($tmpfile)) == strtolower($nameMod.'.class.php')) {
+		$nameMod = substr(basename($tmpfile), 0, -strlen('.class.php'));
+		break;
+	}
+}
+dol_include_once('/'.$namemodule.'/core/modules/'.$nameMod.'.class.php');
+
 $tmpmodule = new $nameMod($db);
 
 $moduleUrlPath='';
