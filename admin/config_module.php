@@ -103,6 +103,12 @@ function nsinfoCfgIsSecret($name)
 
 $all = nsinfoCfgConstants($db, $prefix);
 
+// Données propres au module (tables) : le module peut fournir <module>CfgExportData($db) qui renvoie
+// array(nom => lignes) et <module>CfgImportData($db, $user, $données) qui renvoie le nombre d'enregistrements importés (< 0 en cas d'erreur)
+$dataexport = $namemodule.'CfgExportData';
+$dataimport = $namemodule.'CfgImportData';
+$hasdata = function_exists($dataexport);
+
 /*
  * Actions
  */
@@ -130,6 +136,9 @@ if ($action == 'download' && $tokenok) {
 		'secrets' => $withsecrets ? 1 : 0,
 		'constants' => $constants,
 	);
+	if ($hasdata && GETPOSTINT('withdata')) {
+		$data['data'] = $dataexport($db);
+	}
 	header('Content-Type: application/json; charset=utf-8');
 	// Le nom du fichier contient le nom du module, celui de la société et la date de création
 	$company = trim(preg_replace('/[^A-Za-z0-9]+/', '_', dol_string_unaccent((string) $mysoc->name)), '_');
@@ -180,8 +189,21 @@ if ($action == 'import' && $tokenok) {
 				$reset++;
 			}
 		}
-		$db->commit();
-		setEventMessages($langs->trans('NsinfoCfgImported', $nb), null, 'mesgs');
+		$nbdata = 0;
+		if (isset($data['data']) && is_array($data['data'])) {
+			$nbdata = function_exists($dataimport) ? (int) $dataimport($db, $user, $data['data']) : -1;
+		}
+		if ($nbdata < 0) {
+			$db->rollback();
+			setEventMessages($langs->trans('NsinfoCfgDataError'), null, 'errors');
+			$reset = $skipped = 0;
+		} else {
+			$db->commit();
+			setEventMessages($langs->trans('NsinfoCfgImported', $nb), null, 'mesgs');
+		}
+		if ($nbdata > 0) {
+			setEventMessages($langs->trans('NsinfoCfgDataImported', $nbdata), null, 'mesgs');
+		}
 		if ($reset > 0) {
 			setEventMessages($langs->trans('NsinfoCfgReset', $reset), null, 'mesgs');
 		}
@@ -243,7 +265,14 @@ if ($subtab == 'export') {
 	}
 	print '</table></div><br>';
 	print '<label><input type="checkbox" name="withsecrets" value="1"> '.$langs->trans('NsinfoCfgWithSecrets').'</label><br><br>';
-	print '<div class="center"><button type="submit" class="butAction nsinfo-cfgbtn"'.(empty($all) ? ' disabled' : '').'>'.nsinfoFaIcon('download', '', 'solid', 'paddingright').$langs->trans('Download').'</button></div>';
+	$nbdata = 0;
+	if ($hasdata) {
+		foreach ((array) $dataexport($db) as $rows) {
+			$nbdata += is_array($rows) ? count($rows) : 0;
+		}
+		print '<label><input type="checkbox" name="withdata" value="1" checked> '.$langs->trans('NsinfoCfgWithData', $nbdata).'</label><br><br>';
+	}
+	print '<div class="center"><button type="submit" class="butAction nsinfo-cfgbtn"'.(empty($all) && empty($nbdata) ? ' disabled' : '').'>'.nsinfoFaIcon('download', '', 'solid', 'paddingright').$langs->trans('Download').'</button></div>';
 	print '</form>';
 	print '<script nonce="'.getNonce().'">document.getElementById("nsinfocfgdetail").addEventListener("change",function(){document.getElementById("nsinfocfglist").style.display=this.checked?"":"none";});document.getElementById("nsinfocfgall").addEventListener("change",function(){var c=this.checked;document.querySelectorAll(".nsinfocfgsel").forEach(function(e){e.checked=c;});});</script>';
 }

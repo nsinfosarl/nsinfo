@@ -164,6 +164,9 @@ NsinfoCfgReset = %s paramètre(s) remis à zéro (absents du fichier).
 NsinfoCfgImportHelp = Seuls les paramètres dont le nom commence par %s sont importés ; ceux déjà présents sont remplacés et ceux qui ne sont pas dans le fichier sont remis à zéro.
 NsinfoCfgCount = %s paramètre(s) enregistré(s) dans ce module, dont %s sensible(s) (mot de passe, clé, jeton).
 NsinfoCfgShowDetail = Afficher le détail des paramètres (pour choisir ceux à exporter)
+NsinfoCfgWithData = Inclure les données du module (%s enregistrement(s))
+NsinfoCfgDataImported = %s enregistrement(s) de données du module importé(s).
+NsinfoCfgDataError = Import annulé : les données du module n'ont pas pu être enregistrées (aucun paramètre modifié).
 NsinfoTradScopeForced = Portée imposée par ce module (non modifiable).
 
 # Onglet « Modules NS INFO »

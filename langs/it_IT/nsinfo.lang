@@ -161,6 +161,9 @@ NsinfoCfgReset = %s parametro/i azzerato/i (assenti dal file).
 NsinfoCfgImportHelp = Sono importati solo i parametri il cui nome inizia con %s; quelli già presenti vengono sostituiti.
 NsinfoCfgCount = %s parametro/i salvato/i in questo modulo, di cui %s sensibile/i (password, chiave, token).
 NsinfoCfgShowDetail = Mostra il dettaglio dei parametri (per scegliere quelli da esportare)
+NsinfoCfgWithData = Includere i dati del modulo (%s record)
+NsinfoCfgDataImported = %s record di dati del modulo importati.
+NsinfoCfgDataError = Importazione annullata: impossibile salvare i dati del modulo (nessun parametro modificato).
 NsinfoTradScopeForced = Ambito imposto da questo modulo (non modificabile).
 
 # Onglet « Modules NS INFO »

@@ -1,5 +1,8 @@
 # CHANGELOG NSINFO FOR [DOLIBARR ERP CRM](https://www.dolibarr.org)
 
+## 24.1.2 - 17/12/2026
+- Sauvegarde des paramètres : les données propres à un module (tables) partent aussi dans le JSON quand le module fournit <module>CfgExportData() et <module>CfgImportData() (case « Inclure les données du module » cochée par défaut, avec le nombre d'enregistrements ; tout l'import est annulé si les données ne peuvent pas être enregistrées)
+
 ## 24.1.1 - 11/12/2026
 - Réglages, type « shortcut » : le message de refus d'une combinaison affiche de nouveau la combinaison tapée (%s gardé dans les textes passés au navigateur)
 - js/shortcut.js : en-tête de copyright complété

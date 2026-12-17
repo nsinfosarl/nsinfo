@@ -161,6 +161,9 @@ NsinfoCfgReset = %s Einstellung(en) auf null zurückgesetzt (nicht in der Datei)
 NsinfoCfgImportHelp = Nur Einstellungen, deren Name mit %s beginnt, werden importiert; bereits vorhandene werden ersetzt.
 NsinfoCfgCount = %s Einstellung(en) in diesem Modul gespeichert, davon %s sensibel (Passwort, Schlüssel, Token).
 NsinfoCfgShowDetail = Details der Einstellungen anzeigen (zur Auswahl der zu exportierenden)
+NsinfoCfgWithData = Moduldaten einschließen (%s Datensatz/Datensätze)
+NsinfoCfgDataImported = %s Moduldatensatz/-datensätze importiert.
+NsinfoCfgDataError = Import abgebrochen: Die Moduldaten konnten nicht gespeichert werden (keine Einstellung geändert).
 NsinfoTradScopeForced = Von diesem Modul vorgegebener Geltungsbereich (nicht änderbar).
 
 # Onglet « Modules NS INFO »

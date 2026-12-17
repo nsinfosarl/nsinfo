@@ -15,7 +15,7 @@ function getGlobalConst($variable, $dolversion = 18)
 }
 
 /**
- * Var_dump simple à 2 entrée possible
+ * Var_dump simple avec 2 entrées possibles
  * @param $val
  * @param $val2
  * @return void
