@@ -49,6 +49,7 @@ dol_include_once('/nsinfo/lib/autotrad.lib.php');
 
 $action = GETPOST('action', 'aZ09');
 $backtopage = GETPOST('backtopage', 'alpha');
+if (!preg_match('#^/(?![/\\\\])#', $backtopage)) $backtopage = '';	// lien interne seulement (ni javascript:, ni autre site)
 $namemodule = preg_replace('/[^a-z0-9_]/', '', strtolower(GETPOST('namemodule', 'alpha')));
 if ($namemodule === '' || !is_dir(dol_buildpath('/'.$namemodule, 0))) {
 	$namemodule = 'nsinfo';
@@ -135,7 +136,7 @@ $modulelabel = $langs->trans('Module'.ucfirst($namemodule).'Name');
 $page_name = $modulelabel.' - '.$langs->transnoentitiesnoconv('NsinfoTradTab');
 llxHeader('', $page_name);
 
-$linkback = '<a href="'.($backtopage ? $backtopage : DOL_URL_ROOT.'/admin/modules.php?restore_lastsearch_values=1').'">'.$langs->trans("BackToModuleList").'</a>';
+$linkback = '<a href="'.($backtopage ? dol_escape_htmltag($backtopage) : DOL_URL_ROOT.'/admin/modules.php?restore_lastsearch_values=1').'">'.$langs->trans("BackToModuleList").'</a>';
 print load_fiche_titre($page_name, $linkback, 'object_'.$namemodule.'@'.$namemodule);
 
 $head = function_exists($namehead) ? $namehead() : array();

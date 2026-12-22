@@ -1,6 +1,9 @@
 # CHANGELOG NSINFO FOR [DOLIBARR ERP CRM](https://www.dolibarr.org)
 
 ## 24.1.2 - 17/12/2026
+- Page ChangeLog des modules multilingue : ChangeLog-<langue>.md du module (ex. ChangeLog-de_DE.md) affiché dans la langue de l'utilisateur, sinon ChangeLog.md
+- ChangeLog et présentation de nsinfo traduits en anglais, allemand, espagnol et italien
+- Sécurité : le lien de retour des pages ChangeLog, À propos et Traduction n'accepte plus que les adresses internes
 - Sauvegarde des paramètres : les données propres à un module (tables) partent aussi dans le JSON quand le module fournit <module>CfgExportData() et <module>CfgImportData() (case « Inclure les données du module » cochée par défaut, avec le nombre d'enregistrements ; tout l'import est annulé si les données ne peuvent pas être enregistrées)
 
 ## 24.1.1 - 11/12/2026
