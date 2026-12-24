@@ -3,7 +3,7 @@
 ## Information
 
 - Module number : 172760
-- Last update : 17/12/2026
+- Last update : 24/12/2026
 - Publisher : [NSINFO](https://www.ns-info.fr)
 - Theme : Eldy Menu
 - License : GPLv3
@@ -11,7 +11,7 @@
 
 ## Version
 
-- Version : 24.1.2
+- Version : 24.1.3
 - PHP : 7.4 - 8.3
 - Compatibility : Dolibarr 20.0.0 - 24.0.x
 - Warranty period : permanent

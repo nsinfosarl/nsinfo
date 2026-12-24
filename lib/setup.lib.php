@@ -1,5 +1,5 @@
 <?php
-/* Copyright (C) 2021-2024 Nicolas Silobre <nsilobre@ns-info.fr>
+/* Copyright (C) 2021-2024 Nicolas Silobre <contact@ns-info.fr>
  * Lib permettant de mettre en forme les setups
  */
 

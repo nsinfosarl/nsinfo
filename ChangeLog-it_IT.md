@@ -1,5 +1,8 @@
 # CHANGELOG NSINFO FOR [DOLIBARR ERP CRM](https://www.dolibarr.org)
 
+## 24.1.3 - 24/12/2026
+- Prestazioni: i CSS del framework non bloccano più la sessione e restano nella cache del browser. Dopo l'aggiornamento, premere Ctrl+F5 una volta.
+
 ## 24.1.2 - 17/12/2026
 - Pagina ChangeLog dei moduli multilingue: ChangeLog-<langue>.md del modulo (es. ChangeLog-de_DE.md) visualizzato nella lingua dell'utente, altrimenti ChangeLog.md
 - ChangeLog e presentazione di nsinfo tradotti in inglese, tedesco, spagnolo e italiano

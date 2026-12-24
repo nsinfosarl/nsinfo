@@ -1,6 +1,6 @@
 <?php
 /**
- * Copyright (C) 2024 Nicolas SILOBRE <nsilobre@ns-info.fr>
+ * Copyright (C) 2024 Nicolas SILOBRE <contact@ns-info.fr>
  */
 
 function getGlobalConst($variable, $dolversion = 18)

@@ -1,5 +1,5 @@
 <?php
-/* Copyright (C) 2024 Nicolas Silobre <nsilobre@ns-info.fr>
+/* Copyright (C) 2024 Nicolas Silobre <contact@ns-info.fr>
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -40,6 +40,14 @@ if (!defined('NOREQUIREHTML')) {
 }
 if (!defined('NOREQUIREAJAX')) {
 	define('NOREQUIREAJAX', '1');
+}
+// Pas de session : évite le verrou PHP et l'en-tête Pragma: no-cache
+if (!defined('NOSESSION')) {
+	define('NOSESSION', '1');
+}
+// Sans session, l'entité vient de l'URL (ajoutée par main.inc.php)
+if (!defined('DOLENTITY') && !empty($_GET['entity']) && (int) $_GET['entity'] > 0) {
+	define('DOLENTITY', (int) $_GET['entity']);
 }
 
 session_cache_limiter('public');
