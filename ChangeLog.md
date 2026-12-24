@@ -2,8 +2,6 @@
 
 ## 24.1.3 - 24/12/2026
 - Performance : les CSS du framework ne bloquent plus la session et restent en cache dans le navigateur. Après la mise à jour, faire Ctrl+F5 une fois.
-
-## 24.1.2 - 17/12/2026
 - Page ChangeLog des modules multilingue : ChangeLog-<langue>.md du module (ex. ChangeLog-de_DE.md) affiché dans la langue de l'utilisateur, sinon ChangeLog.md
 - ChangeLog et présentation de nsinfo traduits en anglais, allemand, espagnol et italien
 - Sécurité : le lien de retour des pages ChangeLog, À propos et Traduction n'accepte plus que les adresses internes

@@ -2,8 +2,6 @@
 
 ## 24.1.3 - 24/12/2026
 - Leistung: Die CSS-Dateien des Frameworks blockieren die Sitzung nicht mehr und bleiben im Browser-Cache. Drücken Sie nach der Aktualisierung einmal Strg+F5.
-
-## 24.1.2 - 17/12/2026
 - Mehrsprachige ChangeLog-Seite der Module: Die Datei ChangeLog-<langue>.md des Moduls (z. B. ChangeLog-de_DE.md) wird in der Sprache des Benutzers angezeigt, andernfalls ChangeLog.md
 - ChangeLog und Vorstellung von nsinfo ins Englische, Deutsche, Spanische und Italienische übersetzt
 - Sicherheit: Der Rücklink der Seiten ChangeLog, Über und Übersetzung akzeptiert nur noch interne Adressen
