@@ -1,5 +1,8 @@
 # CHANGELOG NSINFO FOR [DOLIBARR ERP CRM](https://www.dolibarr.org)
 
+## 24.1.5 - 27/12/2026
+- Massenaktionen, Standard der NS INFO-Module: Leiste `nsinfoMassBar()` schwebend am unteren Bildschirmrand, sobald eine Zeile angekreuzt ist (Anzahl, Menü, Auswahl und Bestätigung, „Alle abwählen“); Kästchen „Alle auswählen“ je Tabelle `nsinfoMassAll()`
+
 ## 24.1.4 - 27/12/2026
 - Register Über: Link zum NSINFO-Shop (store.ns-info.fr) neben dem Dolistore
 

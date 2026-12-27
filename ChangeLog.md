@@ -1,5 +1,8 @@
 # CHANGELOG NSINFO FOR [DOLIBARR ERP CRM](https://www.dolibarr.org)
 
+## 24.1.5 - 27/12/2026
+- Actions de masse, standard des modules NS INFO : barre `nsinfoMassBar()` flottante en bas de l'écran dès qu'une ligne est cochée (nombre, menu, choix et confirmation, « Tout décocher ») ; case « Tout cocher » par tableau `nsinfoMassAll()`
+
 ## 24.1.4 - 27/12/2026
 - Onglet À propos : lien vers la boutique NSINFO (store.ns-info.fr) à côté du Dolistore
 

@@ -276,6 +276,73 @@ function nsinfoDropZone($htmlname, $url, $action, $hiddens = array(), $label = '
 }
 
 /**
+ * Barre des actions de masse, flottante en bas de l'écran dès qu'une ligne est cochée (standard des modules NS INFO) :
+ * nombre de lignes cochées, menu des actions, « Tout décocher » ; puis choix et confirmation au même endroit.
+ * À afficher après le tableau, avant la fin de son formulaire. Script js/modules/massBar.js ;
+ * le style est dans la page : une feuille CSS gardée par le navigateur après une mise à jour ne casse pas la barre.
+ *     $menu = $form->selectMassAction('', $arrayofmassactions);		// plus dans print_barre_liste()
+ *     print nsinfoMassBar($menu, $panel);
+ * Lignes : <input type="checkbox" class="flat checkforselect" name="toselect[]" value="ID"> ; titre du tableau :
+ * nsinfoMassAll() ou $form->showCheckAddButtons(). Bouton de validation du choix : classe nsinfo-massok.
+ *
+ * @param	string	$menu	Menu des actions ($form->selectMassAction()), '' si aucune action permise
+ * @param	string	$panel	Choix ou confirmation de l'action demandée (HTML), affiché à la place du menu
+ * @return	string			HTML de la barre (et chargement du script, une seule fois par page)
+ */
+function nsinfoMassBar($menu, $panel = '')
+{
+	global $langs;
+	static $scriptloaded = 0;
+
+	if ((string) $menu === '' && $panel === '') {
+		return '';
+	}
+	$langs->load('nsinfo@nsinfo');
+
+	$out = '';
+	if (!$scriptloaded) {
+		$out .= '<style>
+.nsinfo-massbar { display: none; position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); z-index: 90; box-sizing: border-box; width: max-content; max-width: calc(100vw - 24px); flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 10px 16px; background: var(--colorbackbody, #fff); border: 1px solid rgba(85, 56, 133, .45); border-top: 3px solid #553885; border-radius: 10px; box-shadow: 0 6px 24px rgba(0, 0, 0, .28); }
+.nsinfo-massbar.nsinfo-massbar-on, .nsinfo-massbar.nsinfo-massbar-step { display: flex; }
+.nsinfo-massbar .nsinfo-massnb { font-weight: 600; white-space: nowrap; }
+.nsinfo-massbar .nsinfo-massmenu > div, .nsinfo-massbar .nsinfo-massmenu .centpercent { display: flex; align-items: center; gap: 8px; width: auto; }
+.nsinfo-massbar .button { margin: 0; }
+.nsinfo-massspace { padding-bottom: 90px; }
+</style>';
+		$version = @filemtime(dol_buildpath('/nsinfo/js/modules/massBar.js', 0));
+		$out .= '<script src="' . dol_buildpath('/nsinfo/js/modules/massBar.js', 1) . '?v=' . ((int) $version) . '"></script>' . "\n";
+		$scriptloaded = 1;
+	}
+
+	$out .= '<div class="nsinfo-massbar' . ($panel !== '' ? ' nsinfo-massbar-step' : '') . '">';
+	$out .= '<span class="nsinfo-massnb" role="status" data-text="' . dol_escape_htmltag($langs->trans('NSINFO_MassSelected', '__NB__')) . '"></span>';
+	if ($panel !== '') {
+		$out .= $panel;
+	} else {
+		$out .= '<span class="nsinfo-massmenu">' . $menu . '</span>';
+		$out .= '<button type="button" class="nsinfo-massnone button button-cancel smallpaddingimp">' . $langs->trans('NSINFO_MassUncheck') . '</button>';
+	}
+	$out .= '</div>';
+
+	return $out;
+}
+
+/**
+ * Case « Tout cocher » du titre d'un tableau, pour les pages à plusieurs tableaux (voir nsinfoMassBar())
+ *
+ * @return	string	HTML de la case
+ */
+function nsinfoMassAll()
+{
+	global $langs;
+
+	$langs->load('nsinfo@nsinfo');
+	$label = dol_escape_htmltag($langs->trans('NSINFO_MassAll'));
+
+	return '<input type="checkbox" class="flat nsinfo-massall" title="' . $label . '" aria-label="' . $label . '">';
+}
+
+/**
  * Id (llx_rights_def) d'un droit de l'entité courante
  *
  * @param	string	$module		Module (classe des droits, par ex. 'produit')

@@ -73,6 +73,9 @@ NSINFO_MinimizeMenu=Menü einklappen
 NSINFO_MaximizeMenu=Menü ausklappen
 NSINFO_DropZoneLabel=Dateien hier ablegen oder klicken, um sie auszuwählen
 NSINFO_DropZoneSending=Wird hochgeladen…
+NSINFO_MassSelected=Ausgewählt: %s
+NSINFO_MassUncheck=Alle abwählen
+NSINFO_MassAll=Alle auswählen
 
 NsinfoTradTab = Automatische Übersetzung
 NsinfoTradIntro = Wählen Sie eine Übersetzungs-API: Neben jedem zu übersetzenden Feld erscheint eine Schaltfläche „Übersetzen“. Die Ausgangssprache ist die Sprache des Benutzers; der übersetzte Text füllt das Feld (mit Aktualisieren speichern).

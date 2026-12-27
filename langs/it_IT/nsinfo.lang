@@ -73,6 +73,9 @@ NSINFO_MinimizeMenu=Riduci il menu
 NSINFO_MaximizeMenu=Espandi il menu
 NSINFO_DropZoneLabel=Trascinate qui i file o fate clic per sceglierli
 NSINFO_DropZoneSending=Invio in corso…
+NSINFO_MassSelected=Selezionati: %s
+NSINFO_MassUncheck=Deseleziona tutto
+NSINFO_MassAll=Seleziona tutto
 
 NsinfoTradTab = Traduzione automatica
 NsinfoTradIntro = Scegliete un'API di traduzione: accanto a ogni campo da tradurre compare un pulsante «Traduci». La lingua di partenza è la lingua dell'utente; il testo tradotto riempie il campo (da salvare con Aggiorna).
