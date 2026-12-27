@@ -3,7 +3,7 @@
 ## Information
 
 - Module number : 172760
-- Last update : 24/12/2026
+- Last update : 27/12/2026
 - Publisher : [NSINFO](https://www.ns-info.fr)
 - Theme : Eldy Menu
 - License : GPLv3

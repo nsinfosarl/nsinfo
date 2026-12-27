@@ -6,6 +6,7 @@
 - ChangeLog y presentación de nsinfo traducidos al inglés, alemán, español e italiano
 - Seguridad: el enlace de retorno de las páginas ChangeLog, Acerca de y Traducción ya solo acepta direcciones internas
 - Copia de seguridad de los parámetros: los datos propios de un módulo (tablas) también se incluyen en el JSON cuando el módulo proporciona <module>CfgExportData() y <module>CfgImportData() (casilla «Incluir los datos del módulo» marcada por defecto, con el número de registros; si los datos no pueden guardarse, se cancela toda la importación)
+- Pestaña Acerca de: enlace a la tienda NSINFO (store.ns-info.fr) junto al Dolistore
 
 ## 24.1.1 - 11/12/2026
 - Ajustes, tipo «shortcut»: el mensaje de rechazo de una combinación vuelve a mostrar la combinación escrita (%s conservado en los textos enviados al navegador)

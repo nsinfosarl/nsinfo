@@ -6,6 +6,7 @@
 - ChangeLog und Vorstellung von nsinfo ins Englische, Deutsche, Spanische und Italienische übersetzt
 - Sicherheit: Der Rücklink der Seiten ChangeLog, Über und Übersetzung akzeptiert nur noch interne Adressen
 - Sicherung der Einstellungen: Die modulspezifischen Daten (Tabellen) werden auch in die JSON-Datei aufgenommen, wenn das Modul <module>CfgExportData() und <module>CfgImportData() bereitstellt (Kontrollkästchen „Moduldaten einschließen“ standardmäßig angekreuzt, mit der Anzahl der Datensätze; der gesamte Import wird abgebrochen, wenn die Daten nicht gespeichert werden können)
+- Register Über: Link zum NSINFO-Shop (store.ns-info.fr) neben dem Dolistore
 
 ## 24.1.1 - 11/12/2026
 - Einstellungen, Typ „shortcut“: Die Meldung zur Ablehnung einer Tastenkombination zeigt wieder die eingegebene Kombination an (%s bleibt in den an den Browser übergebenen Texten erhalten)

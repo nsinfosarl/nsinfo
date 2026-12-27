@@ -6,6 +6,7 @@
 - ChangeLog and presentation of nsinfo translated into English, German, Spanish and Italian
 - Security: the back link of the ChangeLog, About and Translation pages now only accepts internal addresses
 - Settings backup: a module's own data (tables) is also included in the JSON when the module provides <module>CfgExportData() and <module>CfgImportData() ("Include the module data" box ticked by default, with the number of records; the whole import is cancelled if the data cannot be saved)
+- About tab: link to the NSINFO store (store.ns-info.fr) next to the Dolistore
 
 ## 24.1.1 - 11/12/2026
 - Settings, "shortcut" type: the refusal message for a key combination shows the typed combination again (%s kept in the texts passed to the browser)

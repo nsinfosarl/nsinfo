@@ -115,7 +115,8 @@ print '</p></td>' . "\n";
 print '</tr><tr>';
 print '<td width="310px">&nbsp;</td>' . "\n";
 print '<td>&nbsp;&nbsp;</td>';
-print '<td align="left" valign="top"><p>'. $langs->trans("NSINFOAboutDescDolistore").' <a href="https://www.dolistore.com/index.php?controller=search&orderby=position&orderway=desc&tag=&website=marketplace&search_query=NSINFO" border=0 target="_blank"><img src="../img/dolistore.png" width="100" /></a>';
+print '<td align="left" valign="top"><p>'. $langs->trans("NSINFOAboutDescDolistore").' <a href="https://www.dolistore.com/index.php?controller=search&orderby=position&orderway=desc&tag=&website=marketplace&search_query=NSINFO" border=0 target="_blank"><img src="../img/dolistore.png" width="100" /></a>' .
+	' '.$langs->trans("NSINFOAboutDescStore").' <a href="https://store.ns-info.fr" target="_blank" rel="noopener"><img src="../img/nsinfo_store.png" height="56" class="valignmiddle" alt="store.ns-info.fr" title="store.ns-info.fr" /></a>';
 
 print '</tr>';
 

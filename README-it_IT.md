@@ -3,7 +3,7 @@
 ## Informazioni
 
 - Numero del modulo : 172760
-- Ultimo aggiornamento : 24/12/2026
+- Ultimo aggiornamento : 27/12/2026
 - Editore : [NSINFO](https://www.ns-info.fr)
 - Tema : Eldy Menu
 - Licenza : GPLv3
