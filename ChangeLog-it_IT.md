@@ -1,12 +1,14 @@
 # CHANGELOG NSINFO FOR [DOLIBARR ERP CRM](https://www.dolibarr.org)
 
+## 24.1.4 - 27/12/2026
+- Scheda Informazioni: link al negozio NSINFO (store.ns-info.fr) accanto al Dolistore
+
 ## 24.1.3 - 24/12/2026
 - Prestazioni: i CSS del framework non bloccano più la sessione e restano nella cache del browser. Dopo l'aggiornamento, premere Ctrl+F5 una volta.
 - Pagina ChangeLog dei moduli multilingue: ChangeLog-<langue>.md del modulo (es. ChangeLog-de_DE.md) visualizzato nella lingua dell'utente, altrimenti ChangeLog.md
 - ChangeLog e presentazione di nsinfo tradotti in inglese, tedesco, spagnolo e italiano
 - Sicurezza: il link di ritorno delle pagine ChangeLog, Informazioni e Traduzioni accetta solo indirizzi interni
 - Backup dei parametri: anche i dati propri di un modulo (tabelle) vengono inclusi nel JSON quando il modulo fornisce <module>CfgExportData() e <module>CfgImportData() (casella « Includi i dati del modulo » selezionata per impostazione predefinita, con il numero di record; l'intera importazione viene annullata se i dati non possono essere salvati)
-- Scheda Informazioni: link al negozio NSINFO (store.ns-info.fr) accanto al Dolistore
 
 ## 24.1.1 - 11/12/2026
 - Impostazioni, tipo « shortcut »: il messaggio di rifiuto di una combinazione mostra di nuovo la combinazione digitata (%s conservato nei testi passati al browser)

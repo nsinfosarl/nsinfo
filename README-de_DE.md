@@ -11,7 +11,7 @@
 
 ## Version
 
-- Version : 24.1.3
+- Version : 24.1.4
 - PHP : 7.4 - 8.3
 - Kompatibilität : Dolibarr 20.0.0 - 24.0.x
 - Garantiedauer : dauerhaft
